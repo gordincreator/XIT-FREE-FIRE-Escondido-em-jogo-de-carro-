@@ -1,0 +1,14 @@
+settings.gradle.kts
+build.gradle.kts
+gradle.properties
+.github/workflows/build.yml
+app/build.gradle.kts
+app/src/main/AndroidManifest.xml
+app/src/main/java/com/painel/app/MainActivity.kt
+app/src/main/java/com/painel/app/OverlayService.kt
+app/src/main/assets/painel.html
+app/src/main/res/drawable/ic_car.xml
+app/src/main/res/drawable/ic_car_fg.xml
+app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+app/src/main/res/values/colors.xml
